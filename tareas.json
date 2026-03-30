@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "descripcion": "DESPERTAR",
+        "completado": true
+    },
+    {
+        "id": 3,
+        "descripcion": "TROTAR",
+        "completado": true
+    },
+    {
+        "id": 4,
+        "descripcion": "DESAYUNAR",
+        "completado": false
+    },
+    {
+        "id": 5,
+        "descripcion": "TRABAJAR",
+        "completado": false
+    }
+]
